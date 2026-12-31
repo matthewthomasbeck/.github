@@ -1,1 +1,1 @@
-![Profile Banner](profile/images/profile_banner.png)
+![Profile Banner](profile/images/github_banner.jpg)
